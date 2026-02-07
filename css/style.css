@@ -1,0 +1,353 @@
+/* ============================= */
+/* RESET + BASE (STEP 1) */
+/* ============================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #f6f7f8;
+  color: #222;
+  line-height: 1.6;
+}
+
+/* ============================= */
+/* HEADER / NAVBAR (STEP 2) */
+/* ============================= */
+header {
+  background: #0f7c3d;
+  padding: 14px 40px;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: #fff;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.nav-links a:hover {
+  text-decoration: underline;
+}
+
+/* ============================= */
+/* HERO SECTION (STEP 3) */
+/* ============================= */
+.hero {
+  background: linear-gradient(to right, #e8f5e9, #ffffff);
+  padding: 60px 40px;
+}
+
+.hero h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.hero button {
+  background: #0f7c3d;
+  color: #fff;
+  border: none;
+  padding: 12px 20px;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.hero button:hover {
+  background: #0c6732;
+}
+
+/* ============================= */
+/* METRICS */
+/* ============================= */
+.metrics {
+  display: flex;
+  justify-content: space-around;
+  text-align: center;
+  padding: 40px 20px;
+  background: #f4f4f4;
+}
+
+.metric-box h2 {
+  font-size: 36px;
+  color: #0f7c3d;
+  margin-bottom: 10px;
+}
+
+.metric-box p {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+/* ============================= */
+/* PRODUCTS SECTION (STEP 4) */
+/* ============================= */
+.products {
+  padding: 40px;
+}
+
+.products h2 {
+  font-size: 26px;
+  margin-bottom: 20px;
+}
+
+/* Category Pills */
+.categories {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 25px;
+}
+
+.categories button {
+  background: #fff;
+  border: 1px solid #ddd;
+  padding: 8px 14px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.categories button:hover {
+  background: #0f7c3d;
+  color: #fff;
+  border-color: #0f7c3d;
+}
+
+/* ============================= */
+/* PRODUCT GRID & CARDS (STEP 5) */
+/* ============================= */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.product-card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+}
+
+.product-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: contain;
+  margin-bottom: 10px;
+}
+
+.product-card h3 {
+  font-size: 16px;
+  margin-bottom: 6px;
+}
+
+.price {
+  font-size: 18px;
+  font-weight: bold;
+  color: #0f7c3d;
+}
+
+.rating {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 6px;
+}
+
+.sizes {
+  font-size: 13px;
+  color: #777;
+  margin-bottom: 10px;
+}
+
+.enquire-btn {
+  width: 100%;
+  background: #0f7c3d;
+  color: #fff;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.enquire-btn:hover {
+  background: #0c6732;
+}
+
+/* ============================= */
+/* TESTIMONIALS (STEP 6) */
+/* ============================= */
+.testimonials {
+  padding: 40px;
+  background: #fff;
+  text-align: center;
+}
+
+.testimonial-card {
+  max-width: 500px;
+  margin: 20px auto;
+  background: #f9f9f9;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+/* ============================= */
+/* BLOG & FAQ (STEP 7) */
+/* ============================= */
+.blog,
+.faq {
+  padding: 40px;
+}
+
+.blog-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+.faq-item {
+  background: #fff;
+  padding: 15px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+}
+
+.faq-question {
+  cursor: pointer;
+  background: #eee;
+  padding: 10px;
+}
+
+.faq-answer {
+  display: none;
+  padding: 10px;
+  border-top: 1px solid #ddd;
+}
+
+/* ============================= */
+/* DISTRIBUTOR FORM (STEP 8) */
+/* ============================= */
+.distributors {
+  padding: 40px;
+  background: #e8f5e9;
+  text-align: center;
+}
+
+.distributors input {
+  padding: 10px;
+  width: 260px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.distributors button {
+  padding: 10px 16px;
+  background: #0f7c3d;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  margin-left: 10px;
+  cursor: pointer;
+}
+
+.distributors button:hover {
+  background: #0c6732;
+}
+
+/* ============================= */
+/* FOOTER */
+/* ============================= */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #0f7c3d;
+  color: #fff;
+}
+
+/* ENQUIRY MODAL */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 999;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.modal-content {
+  background: #fff;
+  width: 90%;
+  max-width: 400px;
+  margin: 10% auto;
+  padding: 25px;
+  border-radius: 10px;
+  position: relative;
+  text-align: center;
+}
+
+.modal-content h3 {
+  margin-bottom: 10px;
+}
+
+.modal-content input,
+.modal-content textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.modal-content button {
+  margin-top: 15px;
+  width: 100%;
+  background: #0f7c3d;
+  color: #fff;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 14px;
+  font-size: 20px;
+  cursor: pointer;
+}

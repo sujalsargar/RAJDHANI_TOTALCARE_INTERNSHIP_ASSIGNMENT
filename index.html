@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rajdhani Total Care</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+  <!-- HEADER / NAVBAR -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">Rajdhani Total Care</div>
+      <ul class="nav-links">
+        <li><a href="#products">Products</a></li>
+        <li><a href="#rt-series">RT-Series</a></li>
+        <li><a href="#distributors">Distributors</a></li>
+        <li><a href="#blog">Blog</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <h1>Professional Cleaning Solutions Since 1960</h1>
+    <p>Trusted hygiene solutions for homes and industries</p>
+    <button>Explore Products</button>
+  </section>
+
+  <!-- METRICS -->
+  <section class="metrics" id="metrics">
+    <!-- Loaded via JS -->
+  </section>
+
+  <!-- PRODUCTS -->
+  <section class="products" id="products">
+    <h2>Our Products</h2>
+
+    <!-- Category Filters -->
+    <div class="categories">
+      <button data-category="all">All</button>
+      <button data-category="Floor Care">Floor Care</button>
+      <button data-category="Bathroom">Bathroom</button>
+      <button data-category="Kitchen">Kitchen</button>
+      <button data-category="Surface Care">Surface Care</button>
+      <button data-category="Personal Care">Personal Care</button>
+      <button data-category="Professional">Professional</button>
+    </div>
+
+    <!-- Product Cards -->
+    <div class="product-grid" id="productGrid">
+      <!-- Loaded from products.json -->
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials">
+    <h2>What Our Customers Say</h2>
+    <div id="testimonialContainer"></div>
+  </section>
+
+  <!-- BLOG -->
+  <section class="blog" id="blog">
+    <h2>Articles & Insights</h2>
+    <div id="blogContainer"></div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq">
+    <h2>FAQs</h2>
+
+    <div class="faq-container">
+      <div class="faq-item">
+        <h4 class="faq-question">Are Rajdhani products safe for homes?</h4>
+        <p class="faq-answer">
+          Yes, our products are safe and tested for home and commercial use.
+        </p>
+      </div>
+
+      <div class="faq-item">
+        <h4 class="faq-question">Do you provide bulk solutions?</h4>
+        <p class="faq-answer">
+          Yes, we offer professional-grade solutions for bulk and industrial needs.
+        </p>
+      </div>
+
+      <div class="faq-item">
+        <h4 class="faq-question">How can I become a distributor?</h4>
+        <p class="faq-answer">
+          You can submit your email in the distributor form below.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- DISTRIBUTOR ENQUIRY -->
+  <section class="distributors" id="distributors">
+    <h2>Become a Distributor</h2>
+
+    <form id="distributorForm">
+      <input
+        type="email"
+        id="emailInput"
+        placeholder="Enter your email"
+        required
+      />
+      <button type="submit">Submit</button>
+    </form>
+  </section>
+
+  <!-- ENQUIRY MODAL -->
+  <div id="enquiryModal" class="modal">
+    <div class="modal-content">
+      <span class="close-btn">&times;</span>
+      <h3>Product Enquiry</h3>
+
+      <p id="enquiryProduct"></p>
+
+      <input
+        type="email"
+        id="enquiryEmail"
+        placeholder="Your Email"
+        required
+      />
+
+      <textarea
+        id="enquiryMessage"
+        placeholder="Your message"
+        rows="4"
+      ></textarea>
+
+      <button id="sendEnquiryBtn">Send Enquiry</button>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer id="contact">
+    <p>© 2026 Rajdhani Total Care. All Rights Reserved.</p>
+  </footer>
+
+  <!-- JS -->
+  <script src="js/main.js"></script>
+  <script src="js/counters.js"></script>
+  <script src="js/faq.js"></script>
+
+</body>
+</html>

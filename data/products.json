@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "title": "Floor Cleaner Lime 500ml",
+    "price": 89,
+    "rating": 4.7,
+    "reviews": 2456,
+    "sizes": ["500ml", "5L"],
+    "category": "Floor Care",
+    "image": "images/products/floor-lime-500ml.jpg.webp"
+  },
+  {
+    "id": 2,
+    "title": "Floor Cleaner Citrus 1L",
+    "price": 159,
+    "rating": 4.6,
+    "reviews": 1890,
+    "sizes": ["1L", "5L"],
+    "category": "Floor Care",
+    "image": "images/products/floor-citrus-1l.jpg.webp"
+  },
+  {
+    "id": 3,
+    "title": "Toilet Cleaner 1L",
+    "price": 129,
+    "rating": 4.8,
+    "reviews": 3872,
+    "sizes": ["1L", "5L"],
+    "category": "Bathroom",
+    "image": "images/products/toilet-cleaner-1l.jpg.webp"
+  },
+  {
+    "id": 4,
+    "title": "Bathroom Cleaner Spray 500ml",
+    "price": 149,
+    "rating": 4.5,
+    "reviews": 1320,
+    "sizes": ["500ml"],
+    "category": "Bathroom",
+    "image": "images/products/bathroom-cleaner-500ml.jpg.webp"
+  },
+  {
+    "id": 5,
+    "title": "Kitchen Degreaser 500ml",
+    "price": 139,
+    "rating": 4.6,
+    "reviews": 2105,
+    "sizes": ["500ml", "1L"],
+    "category": "Kitchen",
+    "image": "images/products/kitchen-degreaser-500ml.jpg.webp"
+  },
+  {
+    "id": 6,
+    "title": "Dishwash Liquid Lemon 1L",
+    "price": 179,
+    "rating": 4.4,
+    "reviews": 980,
+    "sizes": ["500ml", "1L"],
+    "category": "Kitchen",
+    "image": "images/products/dishwash-liquid-1l.jpg.webp"
+  },
+  {
+    "id": 7,
+    "title": "Multipurpose Surface Cleaner 1L",
+    "price": 169,
+    "rating": 4.6,
+    "reviews": 1540,
+    "sizes": ["1L", "5L"],
+    "category": "Surface Care",
+    "image": "images/products/surface-cleaner-1l.jpg.webp"
+  },
+  {
+    "id": 8,
+    "title": "Glass Cleaner Spray 500ml",
+    "price": 119,
+    "rating": 4.5,
+    "reviews": 860,
+    "sizes": ["500ml"],
+    "category": "Surface Care",
+    "image": "images/products/glass-cleaner-500ml.jpg.webp"
+  },
+  {
+    "id": 9,
+    "title": "Hand Wash Liquid 500ml",
+    "price": 99,
+    "rating": 4.7,
+    "reviews": 2100,
+    "sizes": ["500ml", "1L"],
+    "category": "Personal Care",
+    "image": "images/products/handwash-500ml.jpg.webp"
+  },
+  {
+    "id": 10,
+    "title": "Hand Sanitizer 500ml",
+    "price": 149,
+    "rating": 4.6,
+    "reviews": 1750,
+    "sizes": ["500ml", "1L"],
+    "category": "Personal Care",
+    "image": "images/products/sanitizer-500ml.jpg.webp"
+  },
+  {
+    "id": 11,
+    "title": "Industrial Floor Cleaner 5L",
+    "price": 749,
+    "rating": 4.8,
+    "reviews": 640,
+    "sizes": ["5L", "20L"],
+    "category": "Professional",
+    "image": "images/products/industrial-floor-cleaner-5l.jpg.webp"
+  },
+  {
+    "id": 12,
+    "title": "Heavy Duty Degreaser 5L",
+    "price": 899,
+    "rating": 4.7,
+    "reviews": 520,
+    "sizes": ["5L", "20L"],
+    "category": "Professional",
+    "image": "images/products/heavy-degreaser-5l.jpg.webp"
+  }
+]

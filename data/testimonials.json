@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Anita Sharma",
+    "age": 38,
+    "feedback": "Rajdhani Total Care transformed our hotel hygiene standards!",
+    "image": "images/testimonials/anita.jpg"
+  },
+  {
+    "name": "Ramesh Kumar",
+    "age": 45,
+    "feedback": "Best value for commercial cleaning needs.",
+    "image": "images/testimonials/ramesh.jpg"
+  },
+  {
+    "name": "Priya Das",
+    "age": 32,
+    "feedback": "Floor cleaner works wonders on tough stains!",
+    "image": "images/testimonials/priya.jpg"
+  }
+]
